@@ -1,0 +1,10 @@
+{
+  "name": "台股監測儀表板",
+  "short_name": "台股儀表板",
+  "description": "台股大盤、台指夜盤、融資維持率、三大法人、自選個股與 ETF 折溢價監測",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "zh-Hant-TW"
+}

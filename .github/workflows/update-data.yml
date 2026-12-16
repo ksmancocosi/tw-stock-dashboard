@@ -1,0 +1,46 @@
+name: Update Taiwan Stock Dashboard Data
+
+on:
+  schedule:
+    # 22:00 Asia/Taipei (UTC+8) = 14:00 UTC, Monday to Friday
+    - cron: '0 14 * * 1-5'
+  push:
+    branches: [main]
+    paths:
+      - 'watchlist.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dashboard-data
+  cancel-in-progress: true
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest Taiwan stock & ETF data
+        run: python3 scripts/fetch_data.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/dashboard.json
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            TZ=Asia/Taipei date_str=$(date '+%Y-%m-%d %H:%M')
+            git commit -m "chore(data): auto-update TW stock dashboard (${date_str} TWN)"
+            git push
+          fi

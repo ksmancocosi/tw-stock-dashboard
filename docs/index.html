@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="台股個人監測儀表板：整合加權指數、櫃買指數、台指夜盤、大盤融資維持率、三大法人買賣超、風險分數、自選個股與 ETF 折溢價、配息及成分股。">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("color-scheme");
+      document.querySelector('meta[name="color-scheme"]').content = saved || "light dark";
+    } catch (_) {}
+  </script>
+  <meta name="theme-color" content="#0c1016" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141a23'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23f59e0b'%3ETW%3C/text%3E%3C/svg%3E">
+  <title>台股監測儀表板</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">TW</span>
+        <div class="brand-text">
+          <h1 id="app-title">台股監測儀表板</h1>
+          <p class="update-meta" id="update-meta">載入最新盤後資料中…</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a
+          id="edit-watchlist-link"
+          class="icon-btn"
+          href="https://github.com/ksmancocosi/tw-stock-dashboard/edit/main/watchlist.json"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="在 GitHub 編輯自選股與 ETF 清單"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          <span class="btn-label">清單</span>
+        </a>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="切換深淺色主題" title="切換深淺色主題">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="section-nav" aria-label="快速切換區塊">
+      <a href="#section-market" class="nav-pill is-active" data-section="section-market">大盤與風險</a>
+      <a href="#section-chips" class="nav-pill" data-section="section-chips">融資與法人</a>
+      <a href="#section-stocks" class="nav-pill" data-section="section-stocks">自選個股</a>
+      <a href="#section-etfs" class="nav-pill" data-section="section-etfs">ETF 折溢價</a>
+    </nav>
+  </header>
+
+  <main class="container" id="app-main">
+    <!-- Loading / Error Banner -->
+    <div id="status-banner" class="status-banner" hidden></div>
+
+    <!-- 1. Market Indices + Risk Gauge -->
+    <section id="section-market" class="section" aria-labelledby="heading-market">
+      <div class="section-head">
+        <h2 id="heading-market">大盤指數快照</h2>
+        <span class="badge-muted" id="data-date-badge">資料日期 --</span>
+      </div>
+
+      <div class="indices-grid" id="indices-grid">
+        <!-- Rendered by JS: TAIEX, TPEx, TXF Night -->
+      </div>
+
+      <article class="card risk-card" aria-labelledby="heading-risk">
+        <div class="card-head">
+          <div>
+            <h3 id="heading-risk">大盤風險分數</h3>
+            <p class="card-sub">綜合位階乖離、RSI 動能、三大法人與融資壓力（0–100）</p>
+          </div>
+          <span class="risk-pill" id="risk-pill">--</span>
+        </div>
+
+        <div class="risk-layout">
+          <div class="gauge-wrap">
+            <svg class="gauge-svg" viewBox="0 0 220 138" role="img" aria-label="大盤風險儀表">
+              <defs>
+                <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#10b981"/>
+                  <stop offset="45%" stop-color="#eab308"/>
+                  <stop offset="75%" stop-color="#f97316"/>
+                  <stop offset="100%" stop-color="#ef4444"/>
+                </linearGradient>
+              </defs>
+              <path class="gauge-track" d="M 22 116 A 88 88 0 0 1 198 116" fill="none" stroke-width="14" stroke-linecap="round"/>
+              <path id="gauge-arc" d="M 22 116 A 88 88 0 0 1 198 116" fill="none" stroke="url(#gaugeGrad)" stroke-width="14" stroke-linecap="round" stroke-dasharray="276.46" stroke-dashoffset="276.46"/>
+              <g id="gauge-needle" transform="rotate(-90 110 116)">
+                <line x1="110" y1="116" x2="110" y2="38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="110" cy="116" r="5.5" fill="currentColor"/>
+              </g>
+              <text x="20" y="133" class="gauge-tick">0</text>
+              <text x="110" y="12" text-anchor="middle" class="gauge-tick">50</text>
+              <text x="200" y="133" text-anchor="end" class="gauge-tick">100</text>
+            </svg>
+            <div class="gauge-readout">
+              <span class="gauge-score mono" id="risk-score">--</span>
+              <span class="gauge-unit">/ 100</span>
+            </div>
+          </div>
+
+          <div class="risk-detail">
+            <p class="risk-summary" id="risk-summary">--</p>
+            <div class="factors-list" id="risk-factors"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 2. Margin Maintenance Ratio & Institutional Investors -->
+    <section id="section-chips" class="section" aria-labelledby="heading-chips">
+      <div class="section-head">
+        <h2 id="heading-chips">融資維持率與三大法人</h2>
+        <span class="badge-muted">上市信用與現貨籌碼</span>
+      </div>
+
+      <div class="two-col-grid">
+        <!-- Margin Card -->
+        <article class="card" aria-labelledby="heading-margin">
+          <div class="card-head">
+            <div>
+              <h3 id="heading-margin">大盤融資維持率</h3>
+              <p class="card-sub" id="margin-note">依證交所上市信用交易資料估算</p>
+            </div>
+            <span class="badge-muted mono" id="margin-date">--</span>
+          </div>
+
+          <div class="metric-hero">
+            <span class="metric-big mono" id="margin-ratio">--%</span>
+            <span class="delta-chip mono" id="margin-ratio-chg">--</span>
+          </div>
+
+          <div class="margin-scale" aria-hidden="true">
+            <div class="scale-bar">
+              <span class="scale-zone z-danger" style="width: 30%"></span>
+              <span class="scale-zone z-warn" style="width: 25%"></span>
+              <span class="scale-zone z-ok" style="width: 30%"></span>
+              <span class="scale-zone z-hot" style="width: 15%"></span>
+              <span class="scale-marker" id="margin-marker" style="left: 50%"></span>
+            </div>
+            <div class="scale-labels mono">
+              <span>130% 追繳警戒</span>
+              <span>150%</span>
+              <span>166%</span>
+              <span>180%+</span>
+            </div>
+          </div>
+
+          <div class="mini-stats-grid" id="margin-stats"></div>
+          <div class="spark-block">
+            <div class="spark-head">
+              <span>近 15 日融資餘額走勢（億元）</span>
+              <span class="mono" id="margin-bal-range">--</span>
+            </div>
+            <div id="margin-sparkline" class="sparkline-box"></div>
+          </div>
+        </article>
+
+        <!-- Institutional Card -->
+        <article class="card" aria-labelledby="heading-insti">
+          <div class="card-head">
+            <div>
+              <h3 id="heading-insti">三大法人買賣超</h3>
+              <p class="card-sub">單位：億元（紅買超 / 綠賣超）</p>
+            </div>
+            <span class="badge-muted mono" id="insti-date">--</span>
+          </div>
+
+          <div class="insti-today" id="insti-today"></div>
+
+          <div class="insti-5d-bar" id="insti-5d"></div>
+
+          <div class="chart-block">
+            <div class="spark-head">
+              <span>近 10 日三大法人合計買賣超</span>
+              <span class="mono">單位：億元</span>
+            </div>
+            <div id="insti-bars" class="bar-chart"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Watchlist Individual Stocks -->
+    <section id="section-stocks" class="section" aria-labelledby="heading-stocks">
+      <div class="section-head">
+        <h2 id="heading-stocks">自選個股追蹤</h2>
+        <span class="badge-muted" id="stock-count-badge">-- 檔</span>
+      </div>
+
+      <div class="chip-scroller" id="stock-selector" role="listbox" aria-label="選擇自選個股"></div>
+
+      <article class="card stock-detail-card" id="stock-detail-card">
+        <div class="detail-top" id="stock-detail-header"></div>
+
+        <div class="tabs-bar" role="tablist" aria-label="個股分析維度" id="stock-tablist">
+          <button type="button" role="tab" id="tab-stock-fund" aria-selected="true" data-panel="panel-stock-fund">基本面</button>
+          <button type="button" role="tab" id="tab-stock-chips" aria-selected="false" data-panel="panel-stock-chips">籌碼面</button>
+          <button type="button" role="tab" id="tab-stock-tech" aria-selected="false" data-panel="panel-stock-tech">技術線型</button>
+        </div>
+
+        <div class="tab-panels">
+          <div role="tabpanel" id="panel-stock-fund" aria-labelledby="tab-stock-fund" tabindex="0">
+            <div class="panel-inner" id="stock-fund-content"></div>
+          </div>
+          <div role="tabpanel" id="panel-stock-chips" aria-labelledby="tab-stock-chips" hidden="until-found">
+            <div class="panel-inner" id="stock-chips-content"></div>
+          </div>
+          <div role="tabpanel" id="panel-stock-tech" aria-labelledby="tab-stock-tech" hidden="until-found">
+            <div class="panel-inner" id="stock-tech-content">
+              <div class="tech-kpi-strip" id="stock-tech-kpis"></div>
+              <div class="kline-legend">
+                <span><i class="dot dot-ma5"></i>MA5</span>
+                <span><i class="dot dot-ma20"></i>MA20</span>
+                <span class="kline-hint">手指滑動可看每日開高低收</span>
+              </div>
+              <div id="stock-kline-chart" class="kline-chart"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 4. ETF Premium/Discount, Dividends, Holdings -->
+    <section id="section-etfs" class="section" aria-labelledby="heading-etfs">
+      <div class="section-head">
+        <h2 id="heading-etfs">ETF 市價淨值與成分股</h2>
+        <span class="badge-muted" id="etf-count-badge">-- 檔</span>
+      </div>
+
+      <div class="etf-overview-grid" id="etf-overview-grid" role="listbox" aria-label="選擇追蹤 ETF"></div>
+
+      <article class="card etf-detail-card" id="etf-detail-card">
+        <div class="detail-top" id="etf-detail-header"></div>
+        <div class="etf-nav-compare" id="etf-nav-compare"></div>
+
+        <div class="tabs-bar" role="tablist" aria-label="ETF 詳細資訊" id="etf-tablist">
+          <button type="button" role="tab" id="tab-etf-holdings" aria-selected="true" data-panel="panel-etf-holdings">成分股與持股比例</button>
+          <button type="button" role="tab" id="tab-etf-div" aria-selected="false" data-panel="panel-etf-div">歷史配息紀錄</button>
+        </div>
+
+        <div class="tab-panels">
+          <div role="tabpanel" id="panel-etf-holdings" aria-labelledby="tab-etf-holdings" tabindex="0">
+            <div class="panel-inner" id="etf-holdings-content"></div>
+          </div>
+          <div role="tabpanel" id="panel-etf-div" aria-labelledby="tab-etf-div" hidden="until-found">
+            <div class="panel-inner" id="etf-div-content"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>資料來源：臺灣證券交易所（TWSE）、櫃買中心（TPEx）、期交所（TAIFEX）、FinMind、MoneyDJ。</p>
+      <p>排程：每個交易日晚上 22:00（台灣時間）透過 GitHub Actions 自動更新；大盤風險分數為自訂指標模型，僅供盤後研究參考，不構成投資建議。</p>
+      <div class="footer-links">
+        <a href="https://github.com/ksmancocosi/tw-stock-dashboard/actions/workflows/update-data.yml" target="_blank" rel="noopener noreferrer">手動觸發資料更新</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/ksmancocosi/tw-stock-dashboard/edit/main/watchlist.json" target="_blank" rel="noopener noreferrer">修改自選股清單</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
