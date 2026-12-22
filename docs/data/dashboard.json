@@ -1,33 +1,27 @@
 {
   "meta": {
     "title": "C.J 的台股監測儀表板",
-    "updatedAt": "2026/12/21 22:41",
-    "updatedAtIso": "2026-12-21T22:41:41.219325+08:00",
+    "updatedAt": "2026/12/22 22:38",
+    "updatedAtIso": "2026-12-22T22:38:59.702160+08:00",
     "scheduleNote": "每日 22:00（台灣時間）自動更新，修改此清單後會立即觸發更新",
-    "dataDate": "2026-12-21"
+    "dataDate": "2026-12-22"
   },
   "indices": {
     "taiex": {
       "name": "加權指數",
       "symbol": "TAIEX",
-      "date": "2026-12-21",
-      "price": 39520.69,
-      "change": 1083.31,
-      "changePct": 2.82,
-      "turnoverBillion": 7536.53,
-      "ma5": 37838.78,
-      "ma20": 39105.44,
-      "ma60": 43145.05,
-      "rsi14": 49.59,
-      "bias20": 1.06,
-      "bias60": -8.4,
+      "date": "2026-12-22",
+      "price": 38667.49,
+      "change": -853.2,
+      "changePct": -2.16,
+      "turnoverBillion": 7313.93,
+      "ma5": 38351.86,
+      "ma20": 39032.69,
+      "ma60": 42992.84,
+      "rsi14": 46.39,
+      "bias20": -0.94,
+      "bias60": -10.06,
       "history": [
-        {
-          "date": "2026-11-10",
-          "close": 42711.92,
-          "change": 1050.22,
-          "turnoverBillion": 10340.12
-        },
         {
           "date": "2026-11-11",
           "close": 44257.15,
@@ -201,16 +195,22 @@
           "close": 39520.69,
           "change": 1083.31,
           "turnoverBillion": 7536.53
+        },
+        {
+          "date": "2026-12-22",
+          "close": 38667.49,
+          "change": -853.2,
+          "turnoverBillion": 7313.93
         }
       ]
     },
     "tpex": {
       "name": "櫃買指數",
       "symbol": "TPEx",
-      "date": "2026-12-21",
-      "price": 304.8,
-      "change": 4.64,
-      "changePct": 1.55,
+      "date": "2026-12-22",
+      "price": 304.01,
+      "change": -0.79,
+      "changePct": -0.26,
       "history": [
         {
           "date": "2026-12-01",
@@ -331,6 +331,14 @@
           "low": 301.37,
           "close": 304.8,
           "change": 4.64
+        },
+        {
+          "date": "2026-12-22",
+          "open": 304.61,
+          "high": 312.85,
+          "low": 301.82,
+          "close": 304.01,
+          "change": -0.79
         }
       ]
     },
@@ -339,28 +347,28 @@
       "contract": "臺指期017",
       "symbol": "TXFA7-M",
       "session": "night",
-      "date": "2026-12-21",
-      "time": "22:41:50",
-      "price": 39676.0,
-      "change": -216.0,
-      "changePct": -0.54,
-      "open": 39921.0,
-      "high": 40074.0,
-      "low": 39652.0,
-      "refPrice": 39892.0,
-      "volume": 12793
+      "date": "2026-12-22",
+      "time": "22:39:05",
+      "price": 38385.0,
+      "change": -541.0,
+      "changePct": -1.39,
+      "open": 38867.0,
+      "high": 38896.0,
+      "low": 38053.0,
+      "refPrice": 38926.0,
+      "volume": 21750
     }
   },
   "margin": {
-    "date": "2026-12-21",
-    "maintenanceRatio": 158.6,
-    "maintenanceRatioChange": -1.71,
-    "marginBalanceBillion": 4240.06,
-    "marginBalanceChangeBillion": 20.33,
-    "marginLots": 8464746,
-    "marginLotsChange": -9303,
-    "shortLots": 192975,
-    "shortLotsChange": 4992,
+    "date": "2026-12-22",
+    "maintenanceRatio": 162.47,
+    "maintenanceRatioChange": 3.87,
+    "marginBalanceBillion": 4243.33,
+    "marginBalanceChangeBillion": 3.27,
+    "marginLots": 8503634,
+    "marginLotsChange": 38891,
+    "shortLots": 210009,
+    "shortLotsChange": 17033,
     "note": "依證交所上市信用交易餘額與收盤價估算（非整戶擔保維持率）",
     "ratioHistory": [
       {
@@ -387,13 +395,14 @@
         "date": "2026-12-21",
         "ratio": 158.6,
         "balanceBillion": 4240.06
+      },
+      {
+        "date": "2026-12-22",
+        "ratio": 162.47,
+        "balanceBillion": 4243.33
       }
     ],
     "balanceHistory": [
-      {
-        "date": "2026-12-01",
-        "balanceBillion": 4340.52
-      },
       {
         "date": "2026-12-02",
         "balanceBillion": 4341.8
@@ -449,32 +458,29 @@
       {
         "date": "2026-12-21",
         "balanceBillion": 4240.06
+      },
+      {
+        "date": "2026-12-22",
+        "balanceBillion": 4243.33
       }
     ]
   },
   "institutional": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "latest": {
-      "date": "2026-12-21",
-      "foreign": 505.59,
-      "trust": 41.8,
-      "dealer": 97.82,
-      "total": 645.21
+      "date": "2026-12-22",
+      "foreign": -158.11,
+      "trust": -20.6,
+      "dealer": 0.12,
+      "total": -178.59
     },
     "sum5d": {
-      "foreign": 527.87,
-      "trust": 39.22,
-      "dealer": 211.65,
-      "total": 778.74
+      "foreign": 459.53,
+      "trust": 217.32,
+      "dealer": 206.44,
+      "total": 883.29
     },
     "history": [
-      {
-        "date": "2026-12-04",
-        "foreign": -412.18,
-        "trust": 74.05,
-        "dealer": -49.21,
-        "total": -387.34
-      },
       {
         "date": "2026-12-07",
         "foreign": -107.07,
@@ -551,11 +557,18 @@
         "trust": 41.8,
         "dealer": 97.82,
         "total": 645.21
+      },
+      {
+        "date": "2026-12-22",
+        "foreign": -158.11,
+        "trust": -20.6,
+        "dealer": 0.12,
+        "total": -178.59
       }
     ]
   },
   "risk": {
-    "score": 45,
+    "score": 41,
     "level": "moderate",
     "label": "中性觀望",
     "tone": "neutral",
@@ -563,27 +576,27 @@
     "factors": [
       {
         "name": "位階乖離",
-        "score": 55.3,
+        "score": 45.3,
         "weight": 0.25,
-        "detail": "20日乖離 +1.06%"
+        "detail": "20日乖離 -0.94%"
       },
       {
         "name": "技術動能",
-        "score": 49.6,
+        "score": 46.4,
         "weight": 0.25,
-        "detail": "14日 RSI 49.6"
+        "detail": "14日 RSI 46.4"
       },
       {
         "name": "法人籌碼",
-        "score": 26.6,
+        "score": 23.5,
         "weight": 0.25,
-        "detail": "近5日法人 +778.7 億"
+        "detail": "近5日法人 +883.3 億"
       },
       {
         "name": "融資壓力",
-        "score": 46.9,
+        "score": 50.0,
         "weight": 0.25,
-        "detail": "維持率 158.6%（正常區間）"
+        "detail": "維持率 162.5%（正常區間）"
       }
     ]
   },
@@ -592,15 +605,15 @@
       "code": "2330",
       "name": "台積電",
       "note": "權值核心",
-      "date": "2026-12-21",
-      "price": 2195.0,
-      "change": 70.0,
-      "changePct": 3.29,
-      "volumeLots": 28841.7,
+      "date": "2026-12-22",
+      "price": 2145.0,
+      "change": -50.0,
+      "changePct": -2.28,
+      "volumeLots": 23705.4,
       "fundamentals": {
-        "pe": 21.63,
-        "pb": 7.87,
-        "yieldPct": 1.04,
+        "pe": 22.34,
+        "pb": 8.13,
+        "yieldPct": 1.0,
         "revenues": [
           {
             "ym": "2026/06",
@@ -642,19 +655,12 @@
       },
       "chips": {
         "sum5d": {
-          "foreign": -699.8,
-          "trust": -2342.5,
-          "dealer": 8013.9,
-          "total": 4971.5
+          "foreign": 2232.1,
+          "trust": -888.1,
+          "dealer": 7004.1,
+          "total": 8348.0
         },
         "daily": [
-          {
-            "date": "2026-12-11",
-            "foreign": -7111.2,
-            "trust": 70.0,
-            "dealer": -250.5,
-            "total": -7291.6
-          },
           {
             "date": "2026-12-14",
             "foreign": 2186.0,
@@ -696,31 +702,30 @@
             "trust": 583.4,
             "dealer": 1972.4,
             "total": 8944.5
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -6569.9,
+            "trust": 343.5,
+            "dealer": 744.8,
+            "total": -5481.6
           }
         ],
         "margin": {
-          "date": "2026-12-21",
-          "marginBalance": 27413,
-          "marginChange": -551,
-          "shortBalance": 26,
-          "shortChange": 8,
+          "date": "2026-12-22",
+          "marginBalance": 27968,
+          "marginChange": 555,
+          "shortBalance": 24,
+          "shortChange": -2,
           "shortMarginRatio": 0.09
         }
       },
       "technicals": {
-        "ma5": 2086.0,
-        "ma20": 2157.0,
-        "ma60": 2300.17,
-        "rsi14": 52.28,
+        "ma5": 2115.0,
+        "ma20": 2152.75,
+        "ma60": 2294.92,
+        "rsi14": 48.51,
         "candles": [
-          {
-            "time": "2026-08-25",
-            "open": 2355.0,
-            "high": 2400.0,
-            "low": 2350.0,
-            "close": 2400.0,
-            "volume": 13538447
-          },
           {
             "time": "2026-08-26",
             "open": 2375.0,
@@ -1352,6 +1357,14 @@
             "low": 2145.0,
             "close": 2195.0,
             "volume": 28841692
+          },
+          {
+            "time": "2026-12-22",
+            "open": 2165.0,
+            "high": 2180.0,
+            "low": 2135.0,
+            "close": 2145.0,
+            "volume": 23705444
           }
         ]
       }
@@ -1360,15 +1373,15 @@
       "code": "2317",
       "name": "鴻海",
       "note": "AI 伺服器",
-      "date": "2026-12-21",
-      "price": 228.0,
-      "change": 5.5,
-      "changePct": 2.47,
-      "volumeLots": 33359.7,
+      "date": "2026-12-22",
+      "price": 225.5,
+      "change": -2.5,
+      "changePct": -1.1,
+      "volumeLots": 28733.8,
       "fundamentals": {
-        "pe": 13.46,
-        "pb": 1.58,
-        "yieldPct": 3.22,
+        "pe": 13.79,
+        "pb": 1.62,
+        "yieldPct": 3.14,
         "revenues": [
           {
             "ym": "2026/06",
@@ -1410,19 +1423,12 @@
       },
       "chips": {
         "sum5d": {
-          "foreign": 15446.9,
-          "trust": 23104.4,
-          "dealer": -2790.1,
-          "total": 35761.0
+          "foreign": 8159.8,
+          "trust": 34738.9,
+          "dealer": -3428.1,
+          "total": 39470.4
         },
         "daily": [
-          {
-            "date": "2026-12-11",
-            "foreign": 121.4,
-            "trust": -621.4,
-            "dealer": -898.9,
-            "total": -1398.9
-          },
           {
             "date": "2026-12-14",
             "foreign": 6190.9,
@@ -1464,31 +1470,30 @@
             "trust": 10792.8,
             "dealer": 913.7,
             "total": 8423.7
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -8239.3,
+            "trust": 10347.5,
+            "dealer": 151.3,
+            "total": 2259.5
           }
         ],
         "margin": {
-          "date": "2026-12-21",
-          "marginBalance": 42469,
-          "marginChange": -407,
-          "shortBalance": 620,
-          "shortChange": -8,
-          "shortMarginRatio": 1.46
+          "date": "2026-12-22",
+          "marginBalance": 42314,
+          "marginChange": -155,
+          "shortBalance": 592,
+          "shortChange": -28,
+          "shortMarginRatio": 1.4
         }
       },
       "technicals": {
-        "ma5": 216.9,
-        "ma20": 217.82,
-        "ma60": 233.47,
-        "rsi14": 55.14,
+        "ma5": 220.8,
+        "ma20": 217.78,
+        "ma60": 233.01,
+        "rsi14": 53.22,
         "candles": [
-          {
-            "time": "2026-08-25",
-            "open": 242.0,
-            "high": 243.5,
-            "low": 238.0,
-            "close": 243.0,
-            "volume": 36819297
-          },
           {
             "time": "2026-08-26",
             "open": 243.0,
@@ -2120,6 +2125,14 @@
             "low": 220.0,
             "close": 228.0,
             "volume": 33359668
+          },
+          {
+            "time": "2026-12-22",
+            "open": 227.0,
+            "high": 228.0,
+            "low": 223.0,
+            "close": 225.5,
+            "volume": 28733769
           }
         ]
       }
@@ -2128,15 +2141,15 @@
       "code": "2454",
       "name": "聯發科",
       "note": "IC 設計",
-      "date": "2026-12-21",
-      "price": 3830.0,
-      "change": 200.0,
-      "changePct": 5.51,
-      "volumeLots": 9601.7,
+      "date": "2026-12-22",
+      "price": 3730.0,
+      "change": -100.0,
+      "changePct": -2.61,
+      "volumeLots": 8101.7,
       "fundamentals": {
-        "pe": 58.39,
-        "pb": 12.46,
-        "yieldPct": 1.47,
+        "pe": 61.61,
+        "pb": 13.14,
+        "yieldPct": 1.4,
         "revenues": [
           {
             "ym": "2026/06",
@@ -2178,19 +2191,12 @@
       },
       "chips": {
         "sum5d": {
-          "foreign": 5871.1,
-          "trust": -2017.6,
-          "dealer": 926.6,
-          "total": 4780.0
+          "foreign": 6434.6,
+          "trust": -1671.0,
+          "dealer": 645.8,
+          "total": 5409.3
         },
         "daily": [
-          {
-            "date": "2026-12-11",
-            "foreign": -1551.3,
-            "trust": -430.2,
-            "dealer": -196.2,
-            "total": -2177.6
-          },
           {
             "date": "2026-12-14",
             "foreign": 214.5,
@@ -2232,31 +2238,30 @@
             "trust": -90.4,
             "dealer": 333.5,
             "total": 2306.0
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": 558.0,
+            "trust": -357.7,
+            "dealer": -11.8,
+            "total": 188.5
           }
         ],
         "margin": {
-          "date": "2026-12-21",
-          "marginBalance": 10689,
-          "marginChange": -185,
-          "shortBalance": 35,
-          "shortChange": 8,
-          "shortMarginRatio": 0.33
+          "date": "2026-12-22",
+          "marginBalance": 10569,
+          "marginChange": -120,
+          "shortBalance": 31,
+          "shortChange": -4,
+          "shortMarginRatio": 0.29
         }
       },
       "technicals": {
-        "ma5": 3587.0,
-        "ma20": 3738.75,
-        "ma60": 4075.83,
-        "rsi14": 52.02,
+        "ma5": 3662.0,
+        "ma20": 3722.75,
+        "ma60": 4051.67,
+        "rsi14": 49.56,
         "candles": [
-          {
-            "time": "2026-08-25",
-            "open": 3725.0,
-            "high": 3735.0,
-            "low": 3655.0,
-            "close": 3735.0,
-            "volume": 5403340
-          },
           {
             "time": "2026-08-26",
             "open": 3730.0,
@@ -2888,6 +2893,14 @@
             "low": 3630.0,
             "close": 3830.0,
             "volume": 9601713
+          },
+          {
+            "time": "2026-12-22",
+            "open": 3830.0,
+            "high": 3900.0,
+            "low": 3720.0,
+            "close": 3730.0,
+            "volume": 8101730
           }
         ]
       }
@@ -2896,15 +2909,15 @@
       "code": "2382",
       "name": "廣達",
       "note": "AI 代工",
-      "date": "2026-12-21",
-      "price": 285.5,
-      "change": 4.5,
-      "changePct": 1.6,
-      "volumeLots": 22870.3,
+      "date": "2026-12-22",
+      "price": 286.5,
+      "change": 1.0,
+      "changePct": 0.35,
+      "volumeLots": 22962.3,
       "fundamentals": {
-        "pe": 11.46,
-        "pb": 3.35,
-        "yieldPct": 5.55,
+        "pe": 11.65,
+        "pb": 3.4,
+        "yieldPct": 5.46,
         "revenues": [
           {
             "ym": "2026/06",
@@ -2946,19 +2959,12 @@
       },
       "chips": {
         "sum5d": {
-          "foreign": -33956.9,
-          "trust": 42357.2,
-          "dealer": 1340.2,
-          "total": 9740.3
+          "foreign": -45948.9,
+          "trust": 57751.0,
+          "dealer": -529.5,
+          "total": 11272.5
         },
         "daily": [
-          {
-            "date": "2026-12-11",
-            "foreign": 87.8,
-            "trust": 1222.0,
-            "dealer": 371.9,
-            "total": 1681.7
-          },
           {
             "date": "2026-12-14",
             "foreign": 310.8,
@@ -3000,31 +3006,30 @@
             "trust": 15910.3,
             "dealer": -335.9,
             "total": 2265.8
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -12523.2,
+            "trust": 15484.8,
+            "dealer": -963.4,
+            "total": 1998.2
           }
         ],
         "margin": {
-          "date": "2026-12-21",
-          "marginBalance": 12007,
-          "marginChange": -75,
-          "shortBalance": 236,
-          "shortChange": 29,
-          "shortMarginRatio": 1.97
+          "date": "2026-12-22",
+          "marginBalance": 11875,
+          "marginChange": -132,
+          "shortBalance": 422,
+          "shortChange": 186,
+          "shortMarginRatio": 3.55
         }
       },
       "technicals": {
-        "ma5": 271.9,
-        "ma20": 271.45,
-        "ma60": 297.19,
-        "rsi14": 56.06,
+        "ma5": 277.5,
+        "ma20": 271.65,
+        "ma60": 296.27,
+        "rsi14": 56.6,
         "candles": [
-          {
-            "time": "2026-08-25",
-            "open": 321.5,
-            "high": 328.5,
-            "low": 319.5,
-            "close": 328.5,
-            "volume": 19366915
-          },
           {
             "time": "2026-08-26",
             "open": 327.5,
@@ -3656,6 +3661,14 @@
             "low": 280.0,
             "close": 285.5,
             "volume": 22870317
+          },
+          {
+            "time": "2026-12-22",
+            "open": 285.5,
+            "high": 289.5,
+            "low": 283.5,
+            "close": 286.5,
+            "volume": 22962270
           }
         ]
       }
@@ -3664,15 +3677,15 @@
       "code": "2308",
       "name": "台達電",
       "note": "電源與散熱",
-      "date": "2026-12-21",
-      "price": 1110.0,
-      "change": 60.0,
-      "changePct": 5.71,
-      "volumeLots": 13249.2,
+      "date": "2026-12-22",
+      "price": 1060.0,
+      "change": -50.0,
+      "changePct": -4.5,
+      "volumeLots": 9402.6,
       "fundamentals": {
-        "pe": 31.53,
-        "pb": 8.57,
-        "yieldPct": 1.1,
+        "pe": 33.33,
+        "pb": 9.06,
+        "yieldPct": 1.05,
         "revenues": [
           {
             "ym": "2026/06",
@@ -3714,19 +3727,12 @@
       },
       "chips": {
         "sum5d": {
-          "foreign": 5390.7,
-          "trust": 556.8,
-          "dealer": -1628.3,
-          "total": 4319.1
+          "foreign": 3194.9,
+          "trust": 2210.8,
+          "dealer": -1411.5,
+          "total": 3994.2
         },
         "daily": [
-          {
-            "date": "2026-12-11",
-            "foreign": -821.2,
-            "trust": -2340.6,
-            "dealer": -276.0,
-            "total": -3437.8
-          },
           {
             "date": "2026-12-14",
             "foreign": -804.4,
@@ -3768,31 +3774,30 @@
             "trust": 1300.1,
             "dealer": 36.6,
             "total": 1529.6
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": -867.0,
+            "trust": 65.9,
+            "dealer": -20.2,
+            "total": -821.3
           }
         ],
         "margin": {
-          "date": "2026-12-21",
-          "marginBalance": 9019,
-          "marginChange": 10,
-          "shortBalance": 179,
-          "shortChange": 52,
-          "shortMarginRatio": 1.98
+          "date": "2026-12-22",
+          "marginBalance": 9059,
+          "marginChange": 40,
+          "shortBalance": 108,
+          "shortChange": -71,
+          "shortMarginRatio": 1.19
         }
       },
       "technicals": {
-        "ma5": 1017.0,
-        "ma20": 1074.75,
-        "ma60": 1368.75,
-        "rsi14": 50.07,
+        "ma5": 1045.2,
+        "ma20": 1073.5,
+        "ma60": 1354.75,
+        "rsi14": 46.39,
         "candles": [
-          {
-            "time": "2026-08-25",
-            "open": 1715.0,
-            "high": 1715.0,
-            "low": 1655.0,
-            "close": 1710.0,
-            "volume": 10537455
-          },
           {
             "time": "2026-08-26",
             "open": 1680.0,
@@ -4424,6 +4429,14 @@
             "low": 1065.0,
             "close": 1110.0,
             "volume": 13249157
+          },
+          {
+            "time": "2026-12-22",
+            "open": 1100.0,
+            "high": 1115.0,
+            "low": 1045.0,
+            "close": 1060.0,
+            "volume": 9402574
           }
         ]
       }
@@ -4432,15 +4445,15 @@
       "code": "2886",
       "name": "兆豐金",
       "note": "金融存股",
-      "date": "2026-12-21",
-      "price": 44.35,
-      "change": -0.4,
-      "changePct": -0.89,
-      "volumeLots": 135257.5,
+      "date": "2026-12-22",
+      "price": 42.2,
+      "change": -2.15,
+      "changePct": -4.85,
+      "volumeLots": 159536.3,
       "fundamentals": {
-        "pe": 16.76,
-        "pb": 1.63,
-        "yieldPct": 3.91,
+        "pe": 16.61,
+        "pb": 1.61,
+        "yieldPct": 3.95,
         "revenues": [
           {
             "ym": "2026/06",
@@ -4482,19 +4495,12 @@
       },
       "chips": {
         "sum5d": {
-          "foreign": 189922.7,
-          "trust": -225191.0,
-          "dealer": 12008.9,
-          "total": -23259.4
+          "foreign": 275765.0,
+          "trust": -331275.0,
+          "dealer": 10055.2,
+          "total": -45454.9
         },
         "daily": [
-          {
-            "date": "2026-12-11",
-            "foreign": -4361.6,
-            "trust": 3282.0,
-            "dealer": 1392.0,
-            "total": 312.4
-          },
           {
             "date": "2026-12-14",
             "foreign": -5780.1,
@@ -4536,31 +4542,30 @@
             "trust": -110023.8,
             "dealer": 3391.3,
             "total": -11381.3
+          },
+          {
+            "date": "2026-12-22",
+            "foreign": 83777.2,
+            "trust": -107450.0,
+            "dealer": 1144.8,
+            "total": -22528.1
           }
         ],
         "margin": {
-          "date": "2026-12-21",
-          "marginBalance": 1671,
-          "marginChange": 143,
-          "shortBalance": 89,
-          "shortChange": 3,
-          "shortMarginRatio": 5.33
+          "date": "2026-12-22",
+          "marginBalance": 2711,
+          "marginChange": 1040,
+          "shortBalance": 78,
+          "shortChange": -11,
+          "shortMarginRatio": 2.88
         }
       },
       "technicals": {
-        "ma5": 45.85,
-        "ma20": 47.46,
-        "ma60": 50.66,
-        "rsi14": 33.52,
+        "ma5": 44.89,
+        "ma20": 46.82,
+        "ma60": 50.53,
+        "rsi14": 28.31,
         "candles": [
-          {
-            "time": "2026-08-25",
-            "open": 46.85,
-            "high": 47.15,
-            "low": 46.5,
-            "close": 47.0,
-            "volume": 23421654
-          },
           {
             "time": "2026-08-26",
             "open": 46.9,
@@ -5192,6 +5197,14 @@
             "low": 44.25,
             "close": 44.35,
             "volume": 135257535
+          },
+          {
+            "time": "2026-12-22",
+            "open": 44.35,
+            "high": 44.55,
+            "low": 42.2,
+            "close": 42.2,
+            "volume": 159536309
           }
         ]
       }
@@ -5202,16 +5215,16 @@
       "code": "0050",
       "name": "元大台灣50",
       "category": "市值型",
-      "marketPrice": 93.15,
-      "change": 0.05,
-      "changePct": 0.05,
-      "estNav": 92.95,
-      "prevNav": 90.19,
-      "premiumDiscountPct": 0.22,
-      "navDate": "2026-12-21",
-      "navTime": "13:30:30",
+      "marketPrice": 90.45,
+      "change": 3.15,
+      "changePct": 3.61,
+      "estNav": 90.53,
+      "prevNav": 92.95,
+      "premiumDiscountPct": -0.09,
+      "navDate": "2026-12-22",
+      "navTime": "13:31:00",
       "ttmDividend": 1.6,
-      "ttmYieldPct": 1.72,
+      "ttmYieldPct": 1.77,
       "dividends": [
         {
           "exDate": "2026-07-21",
@@ -5303,27 +5316,27 @@
       "sectors": [
         {
           "name": "半導體",
-          "weight": 70.57
+          "weight": 70.59
         },
         {
           "name": "金融保險",
-          "weight": 9.01
+          "weight": 8.43
         },
         {
           "name": "電子零組件",
-          "weight": 6.71
+          "weight": 6.83
         },
         {
           "name": "電腦及週邊設備",
-          "weight": 4.23
+          "weight": 4.44
         },
         {
           "name": "其他電子",
-          "weight": 3.77
+          "weight": 3.82
         },
         {
           "name": "通信網路",
-          "weight": 2.15
+          "weight": 2.23
         }
       ]
     },
@@ -5331,16 +5344,16 @@
       "code": "006208",
       "name": "富邦台50",
       "category": "市值型",
-      "marketPrice": 209.8,
-      "change": 0.4,
-      "changePct": 0.19,
-      "estNav": 209.12,
-      "prevNav": 202.92,
-      "premiumDiscountPct": 0.33,
-      "navDate": "2026-12-21",
+      "marketPrice": 203.55,
+      "change": 7.25,
+      "changePct": 3.69,
+      "estNav": 203.67,
+      "prevNav": 209.12,
+      "premiumDiscountPct": -0.06,
+      "navDate": "2026-12-22",
       "navTime": "17:05:00",
       "ttmDividend": 8.63,
-      "ttmYieldPct": 4.11,
+      "ttmYieldPct": 4.24,
       "dividends": [
         {
           "exDate": "2026-11-17",
@@ -5432,27 +5445,27 @@
       "sectors": [
         {
           "name": "半導體",
-          "weight": 70.55
+          "weight": 70.66
         },
         {
           "name": "金融保險",
-          "weight": 9.01
+          "weight": 8.44
         },
         {
           "name": "電子零組件",
-          "weight": 6.72
+          "weight": 6.84
         },
         {
           "name": "電腦及週邊設備",
-          "weight": 4.23
+          "weight": 4.44
         },
         {
           "name": "其他電子",
-          "weight": 3.77
+          "weight": 3.83
         },
         {
           "name": "通信網路",
-          "weight": 2.14
+          "weight": 2.23
         }
       ]
     },
@@ -5460,16 +5473,16 @@
       "code": "0056",
       "name": "元大高股息",
       "category": "高股息",
-      "marketPrice": 45.92,
-      "change": -0.34,
-      "changePct": -0.73,
-      "estNav": 45.67,
-      "prevNav": 44.73,
-      "premiumDiscountPct": 0.55,
-      "navDate": "2026-12-21",
-      "navTime": "13:30:30",
+      "marketPrice": 45.23,
+      "change": 0.95,
+      "changePct": 2.15,
+      "estNav": 45.09,
+      "prevNav": 45.67,
+      "premiumDiscountPct": 0.31,
+      "navDate": "2026-12-22",
+      "navTime": "13:31:00",
       "ttmDividend": 4.936,
-      "ttmYieldPct": 10.75,
+      "ttmYieldPct": 10.91,
       "dividends": [
         {
           "exDate": "2026-10-22",
@@ -5585,27 +5598,27 @@
       "sectors": [
         {
           "name": "金融保險",
-          "weight": 28.69
+          "weight": 25.41
         },
         {
           "name": "電腦及週邊設備",
-          "weight": 19.21
+          "weight": 21.51
         },
         {
           "name": "半導體",
-          "weight": 15.56
+          "weight": 16.48
         },
         {
           "name": "塑膠",
-          "weight": 8.87
-        },
-        {
-          "name": "航運業",
-          "weight": 5.76
+          "weight": 7.18
         },
         {
           "name": "通信網路",
-          "weight": 6.07
+          "weight": 6.2
+        },
+        {
+          "name": "航運業",
+          "weight": 5.84
         }
       ]
     },
@@ -5613,16 +5626,16 @@
       "code": "00878",
       "name": "國泰永續高股息",
       "category": "高股息",
-      "marketPrice": 28.27,
-      "change": -0.07,
-      "changePct": -0.25,
-      "estNav": 28.18,
-      "prevNav": 27.63,
-      "premiumDiscountPct": 0.32,
-      "navDate": "2026-12-21",
-      "navTime": "16:59:58",
+      "marketPrice": 27.97,
+      "change": 0.61,
+      "changePct": 2.23,
+      "estNav": 27.87,
+      "prevNav": 28.18,
+      "premiumDiscountPct": 0.36,
+      "navDate": "2026-12-22",
+      "navTime": "16:59:51",
       "ttmDividend": 3.34,
-      "ttmYieldPct": 11.81,
+      "ttmYieldPct": 11.94,
       "dividends": [
         {
           "exDate": "2026-11-17",
@@ -5738,27 +5751,27 @@
       "sectors": [
         {
           "name": "金融保險",
-          "weight": 34.08
+          "weight": 32.56
         },
         {
           "name": "電腦及週邊設備",
-          "weight": 20.88
+          "weight": 21.73
         },
         {
           "name": "半導體",
-          "weight": 15.86
+          "weight": 16.51
         },
         {
           "name": "通信網路",
-          "weight": 13.39
+          "weight": 13.37
         },
         {
           "name": "半導體",
-          "weight": 4.42
+          "weight": 4.34
         },
         {
           "name": "食品",
-          "weight": 3.49
+          "weight": 3.4
         }
       ]
     },
@@ -5766,16 +5779,16 @@
       "code": "00919",
       "name": "群益台灣精選高息",
       "category": "高股息",
-      "marketPrice": 26.29,
-      "change": 0.07,
-      "changePct": 0.27,
-      "estNav": 26.22,
-      "prevNav": 25.62,
-      "premiumDiscountPct": 0.27,
-      "navDate": "2026-12-21",
+      "marketPrice": 26.15,
+      "change": 0.65,
+      "changePct": 2.55,
+      "estNav": 26.12,
+      "prevNav": 26.21,
+      "premiumDiscountPct": 0.11,
+      "navDate": "2026-12-22",
       "navTime": "15:00:00",
       "ttmDividend": 4.13,
-      "ttmYieldPct": 15.71,
+      "ttmYieldPct": 15.79,
       "dividends": [
         {
           "exDate": "2026-12-16",
@@ -5891,27 +5904,27 @@
       "sectors": [
         {
           "name": "金融保險",
-          "weight": 49.41
+          "weight": 48.07
         },
         {
           "name": "電腦及週邊設備",
-          "weight": 17.93
+          "weight": 20.24
         },
         {
           "name": "航運業",
-          "weight": 8.59
+          "weight": 8.24
         },
         {
           "name": "半導體",
-          "weight": 5.7
+          "weight": 4.94
         },
         {
           "name": "建材營造",
-          "weight": 2.71
+          "weight": 2.99
         },
         {
           "name": "存款",
-          "weight": 2.23
+          "weight": 2.73
         }
       ]
     }
