@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "C.J 的台股監測儀表板",
-    "updatedAt": "2026/12/24 22:38",
-    "updatedAtIso": "2026-12-24T22:38:36.995879+08:00",
+    "updatedAt": "2026/12/25 22:36",
+    "updatedAtIso": "2026-12-25T22:36:40.034453+08:00",
     "scheduleNote": "每日 22:00（台灣時間）自動更新，修改此清單後會立即觸發更新",
     "dataDate": "2026-12-24"
   },
@@ -360,25 +360,14 @@
     },
     "txfNight": {
       "name": "台指夜盤",
-      "contract": "臺指期017",
-      "symbol": "TXFA7-M",
-      "session": "night",
-      "date": "2026-12-24",
-      "time": "22:38:47",
-      "price": 38495.0,
-      "change": 208.0,
-      "changePct": 0.54,
-      "open": 38190.0,
-      "high": 38547.0,
-      "low": 38190.0,
-      "refPrice": 38287.0,
-      "volume": 8199
+      "symbol": "TXF",
+      "error": "暫無期交所報價"
     }
   },
   "margin": {
     "date": "2026-12-24",
-    "maintenanceRatio": 151.77,
-    "maintenanceRatioChange": -7.53,
+    "maintenanceRatio": 154.46,
+    "maintenanceRatioChange": 2.76,
     "marginBalanceBillion": 4203.95,
     "marginBalanceChangeBillion": 1.65,
     "marginLots": 8542124,
@@ -424,7 +413,7 @@
       },
       {
         "date": "2026-12-24",
-        "ratio": 151.77,
+        "ratio": 154.46,
         "balanceBillion": 4203.95
       }
     ],
@@ -594,7 +583,7 @@
     ]
   },
   "risk": {
-    "score": 37,
+    "score": 38,
     "level": "moderate",
     "label": "中性觀望",
     "tone": "neutral",
@@ -620,9 +609,9 @@
       },
       {
         "name": "融資壓力",
-        "score": 41.4,
+        "score": 43.6,
         "weight": 0.25,
-        "detail": "維持率 151.8%（正常區間）"
+        "detail": "維持率 154.5%（正常區間）"
       }
     ]
   },
@@ -637,9 +626,9 @@
       "changePct": 2.66,
       "volumeLots": 14879.2,
       "fundamentals": {
-        "pe": 21.02,
-        "pb": 7.65,
-        "yieldPct": 1.07,
+        "pe": 21.58,
+        "pb": 7.86,
+        "yieldPct": 1.04,
         "revenues": [
           {
             "ym": "2026/06",
@@ -1405,9 +1394,9 @@
       "changePct": 2.51,
       "volumeLots": 24256.6,
       "fundamentals": {
-        "pe": 13.28,
-        "pb": 1.56,
-        "yieldPct": 3.27,
+        "pe": 13.61,
+        "pb": 1.6,
+        "yieldPct": 3.19,
         "revenues": [
           {
             "ym": "2026/06",
@@ -1518,7 +1507,7 @@
         "ma5": 224.1,
         "ma20": 218.85,
         "ma60": 231.97,
-        "rsi14": 52.65,
+        "rsi14": 52.66,
         "candles": [
           {
             "time": "2026-08-28",
@@ -2173,8 +2162,8 @@
       "changePct": 0.14,
       "volumeLots": 5132.7,
       "fundamentals": {
-        "pe": 56.46,
-        "pb": 12.04,
+        "pe": 56.54,
+        "pb": 12.06,
         "yieldPct": 1.52,
         "revenues": [
           {
@@ -2941,9 +2930,9 @@
       "changePct": 2.25,
       "volumeLots": 18352.0,
       "fundamentals": {
-        "pe": 11.81,
-        "pb": 3.45,
-        "yieldPct": 5.39,
+        "pe": 12.08,
+        "pb": 3.53,
+        "yieldPct": 5.27,
         "revenues": [
           {
             "ym": "2026/06",
@@ -3054,7 +3043,7 @@
         "ma5": 287.7,
         "ma20": 273.82,
         "ma60": 294.69,
-        "rsi14": 61.7,
+        "rsi14": 61.71,
         "candles": [
           {
             "time": "2026-08-28",
@@ -3709,9 +3698,9 @@
       "changePct": 4.55,
       "volumeLots": 9403.4,
       "fundamentals": {
-        "pe": 29.73,
-        "pb": 8.08,
-        "yieldPct": 1.17,
+        "pe": 31.08,
+        "pb": 8.45,
+        "yieldPct": 1.12,
         "revenues": [
           {
             "ym": "2026/06",
@@ -3822,7 +3811,7 @@
         "ma5": 1049.0,
         "ma20": 1066.0,
         "ma60": 1325.0,
-        "rsi14": 45.51,
+        "rsi14": 45.52,
         "candles": [
           {
             "time": "2026-08-28",
@@ -4590,7 +4579,7 @@
         "ma5": 43.34,
         "ma20": 46.19,
         "ma60": 50.29,
-        "rsi14": 31.0,
+        "rsi14": 30.99,
         "candles": [
           {
             "time": "2026-08-28",
@@ -5242,8 +5231,8 @@
       "name": "元大台灣50",
       "category": "市值型",
       "marketPrice": 89.25,
-      "change": -3.4,
-      "changePct": -3.67,
+      "change": 2.2,
+      "changePct": 2.53,
       "estNav": 89.07,
       "prevNav": 86.96,
       "premiumDiscountPct": 0.2,
@@ -5371,8 +5360,8 @@
       "name": "富邦台50",
       "category": "市值型",
       "marketPrice": 200.95,
-      "change": -7.4,
-      "changePct": -3.55,
+      "change": 4.8,
+      "changePct": 2.45,
       "estNav": 200.41,
       "prevNav": 195.65,
       "premiumDiscountPct": 0.27,
@@ -5500,8 +5489,8 @@
       "name": "元大高股息",
       "category": "高股息",
       "marketPrice": 44.76,
-      "change": -0.91,
-      "changePct": -1.99,
+      "change": 0.44,
+      "changePct": 0.99,
       "estNav": 44.83,
       "prevNav": 44.3,
       "premiumDiscountPct": -0.16,
@@ -5653,8 +5642,8 @@
       "name": "國泰永續高股息",
       "category": "高股息",
       "marketPrice": 27.71,
-      "change": -0.52,
-      "changePct": -1.84,
+      "change": 0.26,
+      "changePct": 0.95,
       "estNav": 27.72,
       "prevNav": 27.43,
       "premiumDiscountPct": -0.04,
@@ -5806,8 +5795,8 @@
       "name": "群益台灣精選高息",
       "category": "高股息",
       "marketPrice": 26.16,
-      "change": -0.28,
-      "changePct": -1.06,
+      "change": 0.29,
+      "changePct": 1.12,
       "estNav": 26.27,
       "prevNav": 25.92,
       "premiumDiscountPct": -0.42,
