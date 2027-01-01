@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "C.J 的台股監測儀表板",
-    "updatedAt": "2026/12/31 22:42",
-    "updatedAtIso": "2026-12-31T22:42:10.792453+08:00",
+    "updatedAt": "2027/01/01 22:40",
+    "updatedAtIso": "2027-01-01T22:40:06.485059+08:00",
     "scheduleNote": "每日 22:00（台灣時間）自動更新，修改此清單後會立即觸發更新",
     "dataDate": "2026-12-31"
   },
@@ -18,7 +18,7 @@
       "ma5": 38519.2,
       "ma20": 38497.7,
       "ma60": 42014.23,
-      "rsi14": 48.59,
+      "rsi14": 48.51,
       "bias20": 0.88,
       "bias60": -7.57,
       "history": [
@@ -207,194 +207,19 @@
     "tpex": {
       "name": "櫃買指數",
       "symbol": "TPEx",
-      "date": "2026-12-31",
-      "price": 302.22,
-      "change": 2.26,
-      "changePct": 0.75,
-      "history": [
-        {
-          "date": "2026-12-03",
-          "open": 311.59,
-          "high": 324.94,
-          "low": 311.59,
-          "close": 324.92,
-          "change": 14.0
-        },
-        {
-          "date": "2026-12-04",
-          "open": 326.04,
-          "high": 330.44,
-          "low": 317.67,
-          "close": 317.9,
-          "change": -7.02
-        },
-        {
-          "date": "2026-12-07",
-          "open": 315.46,
-          "high": 315.46,
-          "low": 297.17,
-          "close": 300.13,
-          "change": -17.77
-        },
-        {
-          "date": "2026-12-08",
-          "open": 299.17,
-          "high": 305.99,
-          "low": 291.67,
-          "close": 304.39,
-          "change": 4.26
-        },
-        {
-          "date": "2026-12-09",
-          "open": 303.94,
-          "high": 307.0,
-          "low": 298.57,
-          "close": 302.13,
-          "change": -2.26
-        },
-        {
-          "date": "2026-12-10",
-          "open": 305.22,
-          "high": 313.83,
-          "low": 305.22,
-          "close": 310.27,
-          "change": 8.14
-        },
-        {
-          "date": "2026-12-11",
-          "open": 306.38,
-          "high": 306.38,
-          "low": 289.47,
-          "close": 290.7,
-          "change": -19.57
-        },
-        {
-          "date": "2026-12-14",
-          "open": 291.55,
-          "high": 294.94,
-          "low": 286.63,
-          "close": 286.98,
-          "change": -3.72
-        },
-        {
-          "date": "2026-12-15",
-          "open": 285.56,
-          "high": 289.05,
-          "low": 276.49,
-          "close": 280.77,
-          "change": -6.21
-        },
-        {
-          "date": "2026-12-16",
-          "open": 279.87,
-          "high": 290.92,
-          "low": 265.21,
-          "close": 290.92,
-          "change": 10.15
-        },
-        {
-          "date": "2026-12-17",
-          "open": 293.18,
-          "high": 303.62,
-          "low": 293.18,
-          "close": 303.62,
-          "change": 12.7
-        },
-        {
-          "date": "2026-12-18",
-          "open": 306.4,
-          "high": 312.25,
-          "low": 296.4,
-          "close": 300.16,
-          "change": -3.46
-        },
-        {
-          "date": "2026-12-21",
-          "open": 301.45,
-          "high": 305.23,
-          "low": 301.37,
-          "close": 304.8,
-          "change": 4.64
-        },
-        {
-          "date": "2026-12-22",
-          "open": 304.61,
-          "high": 312.85,
-          "low": 301.82,
-          "close": 304.01,
-          "change": -0.79
-        },
-        {
-          "date": "2026-12-23",
-          "open": 303.85,
-          "high": 303.85,
-          "low": 289.36,
-          "close": 289.94,
-          "change": -14.07
-        },
-        {
-          "date": "2026-12-24",
-          "open": 290.96,
-          "high": 293.91,
-          "low": 286.76,
-          "close": 290.22,
-          "change": 0.28
-        },
-        {
-          "date": "2026-12-28",
-          "open": 289.2,
-          "high": 291.97,
-          "low": 280.22,
-          "close": 288.87,
-          "change": -1.35
-        },
-        {
-          "date": "2026-12-29",
-          "open": 289.79,
-          "high": 301.39,
-          "low": 289.79,
-          "close": 300.75,
-          "change": 11.88
-        },
-        {
-          "date": "2026-12-30",
-          "open": 300.8,
-          "high": 300.9,
-          "low": 296.8,
-          "close": 299.96,
-          "change": -0.79
-        },
-        {
-          "date": "2026-12-31",
-          "open": 299.12,
-          "high": 304.45,
-          "low": 297.03,
-          "close": 302.22,
-          "change": 2.26
-        }
-      ]
+      "error": "暫無當月資料",
+      "history": []
     },
     "txfNight": {
       "name": "台指夜盤",
-      "contract": "臺指期017",
-      "symbol": "TXFA7-M",
-      "session": "night",
-      "date": "2026-12-31",
-      "time": "22:42:20",
-      "price": 38764.0,
-      "change": -111.0,
-      "changePct": -0.29,
-      "open": 38780.0,
-      "high": 39041.0,
-      "low": 38652.0,
-      "refPrice": 38875.0,
-      "volume": 11252
+      "symbol": "TXF",
+      "error": "暫無期交所報價"
     }
   },
   "margin": {
     "date": "2026-12-31",
-    "maintenanceRatio": 159.3,
-    "maintenanceRatioChange": 0.39,
+    "maintenanceRatio": 159.27,
+    "maintenanceRatioChange": -0.16,
     "marginBalanceBillion": 4218.81,
     "marginBalanceChangeBillion": 16.12,
     "marginLots": 8546814,
@@ -460,7 +285,7 @@
       },
       {
         "date": "2026-12-31",
-        "ratio": 159.3,
+        "ratio": 159.27,
         "balanceBillion": 4218.81
       }
     ],
@@ -644,9 +469,9 @@
       },
       {
         "name": "技術動能",
-        "score": 48.6,
+        "score": 48.5,
         "weight": 0.25,
-        "detail": "14日 RSI 48.6"
+        "detail": "14日 RSI 48.5"
       },
       {
         "name": "法人籌碼",
@@ -673,9 +498,9 @@
       "changePct": -1.15,
       "volumeLots": 18205.2,
       "fundamentals": {
-        "pe": 22.14,
-        "pb": 8.06,
-        "yieldPct": 1.01,
+        "pe": 21.88,
+        "pb": 7.97,
+        "yieldPct": 1.02,
         "revenues": [
           {
             "ym": "2026/06",
@@ -786,7 +611,7 @@
         "ma5": 2141.0,
         "ma20": 2124.0,
         "ma60": 2258.75,
-        "rsi14": 49.75,
+        "rsi14": 49.76,
         "candles": [
           {
             "time": "2026-09-03",
@@ -1441,9 +1266,9 @@
       "changePct": -0.44,
       "volumeLots": 16913.2,
       "fundamentals": {
-        "pe": 13.64,
+        "pe": 13.58,
         "pb": 1.6,
-        "yieldPct": 3.18,
+        "yieldPct": 3.19,
         "revenues": [
           {
             "ym": "2026/06",
@@ -1554,7 +1379,7 @@
         "ma5": 225.4,
         "ma20": 219.1,
         "ma60": 230.22,
-        "rsi14": 51.68,
+        "rsi14": 51.69,
         "candles": [
           {
             "time": "2026-09-03",
@@ -2209,9 +2034,9 @@
       "changePct": 0.54,
       "volumeLots": 3911.2,
       "fundamentals": {
-        "pe": 59.84,
-        "pb": 12.77,
-        "yieldPct": 1.44,
+        "pe": 60.16,
+        "pb": 12.83,
+        "yieldPct": 1.43,
         "revenues": [
           {
             "ym": "2026/06",
@@ -2977,9 +2802,9 @@
       "changePct": -1.9,
       "volumeLots": 9126.2,
       "fundamentals": {
-        "pe": 11.79,
-        "pb": 3.44,
-        "yieldPct": 5.4,
+        "pe": 11.57,
+        "pb": 3.38,
+        "yieldPct": 5.5,
         "revenues": [
           {
             "ym": "2026/06",
@@ -3745,9 +3570,9 @@
       "changePct": 2.29,
       "volumeLots": 6925.5,
       "fundamentals": {
-        "pe": 32.73,
-        "pb": 8.9,
-        "yieldPct": 1.06,
+        "pe": 33.48,
+        "pb": 9.1,
+        "yieldPct": 1.04,
         "revenues": [
           {
             "ym": "2026/06",
@@ -3858,7 +3683,7 @@
         "ma5": 1077.0,
         "ma20": 1054.5,
         "ma60": 1272.25,
-        "rsi14": 52.0,
+        "rsi14": 51.99,
         "candles": [
           {
             "time": "2026-09-03",
@@ -4626,7 +4451,7 @@
         "ma5": 42.78,
         "ma20": 45.06,
         "ma60": 49.88,
-        "rsi14": 35.23,
+        "rsi14": 35.2,
         "candles": [
           {
             "time": "2026-09-03",
@@ -5278,8 +5103,8 @@
       "name": "元大台灣50",
       "category": "市值型",
       "marketPrice": 90.9,
-      "change": 0.7,
-      "changePct": 0.78,
+      "change": -0.6,
+      "changePct": -0.66,
       "estNav": 90.91,
       "prevNav": 91.65,
       "premiumDiscountPct": -0.01,
@@ -5407,8 +5232,8 @@
       "name": "富邦台50",
       "category": "市值型",
       "marketPrice": 204.15,
-      "change": 1.6,
-      "changePct": 0.79,
+      "change": -1.75,
+      "changePct": -0.85,
       "estNav": 204.51,
       "prevNav": 206.2,
       "premiumDiscountPct": -0.18,
@@ -5536,8 +5361,8 @@
       "name": "元大高股息",
       "category": "高股息",
       "marketPrice": 45.46,
-      "change": 0.14,
-      "changePct": 0.31,
+      "change": -0.3,
+      "changePct": -0.66,
       "estNav": 45.32,
       "prevNav": 45.75,
       "premiumDiscountPct": 0.31,
@@ -5627,16 +5452,16 @@
           "change": "-0.47%"
         },
         {
-          "name": "兆豐金",
-          "sharesK": 593380.0,
-          "weight": 3.74,
-          "change": "+0.02%"
-        },
-        {
           "name": "緯創",
           "sharesK": 170197.0,
           "weight": 3.74,
           "change": "+0.16%"
+        },
+        {
+          "name": "兆豐金",
+          "sharesK": 593380.0,
+          "weight": 3.74,
+          "change": "+0.02%"
         },
         {
           "name": "長榮",
@@ -5689,8 +5514,8 @@
       "name": "國泰永續高股息",
       "category": "高股息",
       "marketPrice": 28.35,
-      "change": 0.15,
-      "changePct": 0.53,
+      "change": -0.07,
+      "changePct": -0.25,
       "estNav": 28.3,
       "prevNav": 28.34,
       "premiumDiscountPct": 0.18,
@@ -5842,8 +5667,8 @@
       "name": "群益台灣精選高息",
       "category": "高股息",
       "marketPrice": 26.2,
-      "change": 0.07,
-      "changePct": 0.27,
+      "change": -0.17,
+      "changePct": -0.64,
       "estNav": 26.09,
       "prevNav": 26.37,
       "premiumDiscountPct": 0.42,
